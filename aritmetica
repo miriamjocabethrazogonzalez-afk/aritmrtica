@@ -1,0 +1,5 @@
+# Realizar la operación aritmética ((3+2)/(2*5))^2
+resultado = ((3 + 2) / (2 * 5)) ** 2
+
+# Mostrar el resultado por pantalla
+print(resultado)
