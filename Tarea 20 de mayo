@@ -1,0 +1,18 @@
+def encontrar_primos_antes_de(n):
+    primos = []
+    for num in range(2, n):
+        es_primo = True
+        for i in range(2, int(num**0.5) + 1):
+            if num % i == 0:
+                es_primo = False
+                break
+        if es_primo:
+            primos.append(num)
+    return primos
+
+# Entrada del usuario
+numero = int(input("Introduce un número entero: "))
+
+# Cálculo y salida
+resultado = encontrar_primos_antes_de(numero)
+print(", ".join(map(str, resultado)))
